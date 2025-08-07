@@ -15,7 +15,7 @@ export async function createComplaintDal(complaint) {
 
 export async function deleteComplaintDal(id) {
     const DB = await connect()
-    const result = await DB.collection("complaints").deleteOne({_id: new ObjectId(id)})
+    return await DB.collection("complaints").deleteOne({_id: new ObjectId(id)})
 }
 
 export async function getComplaineByIdDAL(id) {

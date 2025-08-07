@@ -1,7 +1,7 @@
 import { config } from 'dotenv';
 import { MongoClient, Db } from 'mongodb';
 
-config({ path: '../.env' });
+config();
 
 const client = new MongoClient(process.env.DB_CONNECTION);
 

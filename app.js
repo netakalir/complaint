@@ -1,8 +1,10 @@
 import express from "express";
-import configRoutes from "./routes/configRoutes.js";
+import configRoutes from "./routs/configRouts.js"
 
 const app = express()
 app.use(express.json()) // enable server to parse request body
+app.use(express.urlencoded({extended:true}))
+
 
 configRoutes(app)
 

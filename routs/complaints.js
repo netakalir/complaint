@@ -3,7 +3,6 @@ import{
     getAllComplaints,
     createComplaint,
     deleteComplaint,
-    getComplaineByIdDAL
 } from "../controllers/complaintsController.js"
 
  const router = express.Router() // creates router for local routes
@@ -13,4 +12,3 @@ import{
  router.delete("/deleteComplaint/:id",deleteComplaint)
  
  export default router
- 
